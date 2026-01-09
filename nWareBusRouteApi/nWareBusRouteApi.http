@@ -1,0 +1,6 @@
+@nWareBusRouteApi_HostAddress = http://localhost:5244
+
+GET {{nWareBusRouteApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
